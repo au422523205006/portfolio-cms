@@ -11,8 +11,10 @@ useEffect(() => {
     setPortfolio(res.data);
   };
 
-  loadPortfolio();
+  loadPortfolio();  
 }, []);
+if (!portfolio) return null;
+
   return (
     <section className="min-h-screen flex items-center pt-20">
       <div className="max-w-7xl mx-auto px-6 w-full">
