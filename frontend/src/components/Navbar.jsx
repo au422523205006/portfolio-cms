@@ -4,7 +4,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
         <h1 className="text-2xl font-bold">
-          SK.
+          RR
         </h1>
 
         <div className="hidden md:flex gap-8 text-gray-300">

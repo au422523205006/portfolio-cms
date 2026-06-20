@@ -41,7 +41,7 @@ md:text-7xl
 lg:text-8xl
 font-bold
 leading-none
-break-words
+whitespace-nowrap
 ">
   {portfolio?.hero?.name}
 </h1>
@@ -178,7 +178,7 @@ transition-all duration-500
       ? `${import.meta.env.VITE_BACKEND_URL}${portfolio.hero.image}`
       : "/profile.png"
   }
-  alt="Sudharsan"
+  alt={portfolio?.hero?.name || "Profile"}
 className="
 w-full
 max-w-[320px]
